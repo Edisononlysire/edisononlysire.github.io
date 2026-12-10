@@ -157,15 +157,25 @@ img{display:block;max-width:100%}
 /* Research groups use a narrow label column instead of stacked headings. */
 #publications .section-intro{margin-bottom:25px}
 #publications .section-intro h2{font-size:28px;line-height:1.35;letter-spacing:-.015em;margin:0}
-.research-group{display:grid;grid-template-columns:138px minmax(0,1fr);gap:25px;border-top:1px solid var(--line);padding-top:22px}
+.research-group{display:block;position:relative;border-top:1px solid var(--line);padding-top:22px}
 .research-group+.research-group{margin-top:36px}
-.research-group-title{margin:2px 0 0;color:var(--ink);font-size:15px;line-height:1.5;font-weight:650;letter-spacing:0}
+.research-group-title{position:absolute;top:22px;left:0;width:138px;margin:2px 0 0;color:var(--ink);font-size:15px;line-height:1.5;font-weight:650;letter-spacing:0}
 .research-group-items{min-width:0}
 .research-group .project-detail:first-child{padding-top:0}
 .research-group .project-detail:last-child{border-bottom:0;padding-bottom:0}
-.research-group .project-heading h4{font-size:22px;line-height:1.3;font-weight:650;letter-spacing:-.015em;margin:0;color:var(--ink)}
+.research-group .project-heading{padding-left:163px}
+.research-group .project-heading>div{min-width:0;flex:1 1 320px}
+.research-group .project-heading h4{font-size:18px;line-height:1.4;font-weight:650;letter-spacing:-.01em;margin:0;color:var(--ink)}
 .research-group .project-kicker{font-size:12px;line-height:1.45;font-weight:500;letter-spacing:0;margin:4px 0 0}
 .research-group .project-detail>p{margin-top:13px}
-@media(max-width:750px){.research-group{grid-template-columns:1fr;gap:10px;padding-top:17px}.research-group+.research-group{margin-top:31px}.research-group-title{margin:0;font-size:14px}}
-@media(max-width:520px){#publications .section-intro h2{font-size:25px}.research-group .project-heading h4{font-size:20px}}
-@media print{#publications .section-intro h2{font-size:15pt}.research-group{grid-template-columns:90px minmax(0,1fr);gap:10px;padding-top:6px}.research-group+.research-group{margin-top:9px}.research-group-title{font-size:8pt}.research-group .project-heading h4{font-size:11pt}.research-group .project-kicker{font-size:7pt;margin-top:1px}.research-group .project-detail>p{margin-top:4px}}
+@media(max-width:750px){.research-group{padding-top:17px}.research-group+.research-group{margin-top:31px}.research-group-title{position:static;width:auto;margin:0 0 9px;font-size:14px}.research-group .project-heading{padding-left:0}}
+@media(max-width:520px){#publications .section-intro h2{font-size:25px}.research-group .project-heading h4{font-size:17px}}
+@media print{#publications .section-intro h2{font-size:15pt}.research-group{padding-top:6px}.research-group+.research-group{margin-top:9px}.research-group-title{top:6px;width:90px;font-size:8pt}.research-group .project-heading{padding-left:100px}.research-group .project-heading h4{font-size:9pt}.research-group .project-kicker{font-size:7pt;margin-top:1px}.research-group .project-detail>p{margin-top:4px}}
+
+/* Keep education compact and use a single section-ending rule. */
+#education{padding-bottom:22px;margin-bottom:34px}
+#education .section-intro{margin-bottom:19px}
+.education-list .education-card,.education-list .education-card:last-child{padding:12px 0 13px;gap:9px 20px}
+.education-list .education-card:last-child{border-bottom:0}
+@media(max-width:520px){#education{padding-bottom:17px;margin-bottom:27px}#education .section-intro{margin-bottom:13px}.education-list .education-card,.education-list .education-card:last-child{padding:11px 0 12px;gap:5px}}
+@media print{#education{padding-bottom:6px;margin-bottom:8px}#education .section-intro{margin-bottom:5px}.education-list .education-card,.education-list .education-card:last-child{padding:4px 0}}
