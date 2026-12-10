@@ -53,7 +53,7 @@ img{display:block;max-width:100%}
 
 @media print{@page{size:A4;margin:14mm}html{scroll-behavior:auto}body{background:#fff;font-size:9pt}.site-header,.skip-link,.print-link,.site-footer{display:none!important}.page-shell{display:grid;grid-template-columns:155px 1fr;box-shadow:none;min-height:0}.profile-panel{padding:0 16px 0 0;background:#fff}.profile-inner{position:static;display:block}.portrait{width:135px;height:165px;box-shadow:none;border-radius:2px}.profile-identity{margin-top:9px}.profile-identity h1{font-size:18pt}.profile-overline{font-size:7pt}.profile-en{font-size:10pt;margin-bottom:4px}.profile-affiliation,.profile-description{font-size:8pt;line-height:1.45}.profile-description{margin-top:9px}.profile-facts{margin:8px 0}.profile-facts span{font-size:7pt;padding:1px 6px}.contact-list{margin-top:7px}.contact-list a{padding:5px 0}.contact-list a span{font-size:7pt}.contact-list a strong{font-size:8pt}.main-content{padding:0 0 0 15px}.section-intro{margin-bottom:12px}.section-intro h2{font-size:17pt;margin:3px 0}.section-intro>p:last-child{font-size:7.5pt}.content-section{padding-bottom:13px;margin-bottom:13px}.group-heading{font-size:8pt;padding-bottom:3px}.research-entry,.experience-entry{padding:8px 0;break-inside:avoid}.entry-heading h4,.entry-heading h3{font-size:10pt}.status,.entry-role,.experience-type{font-size:7pt}.entry-subtitle{font-size:7pt;margin:2px 0}.entry-summary,.experience-entry>p,.experience-entry li{font-size:7.5pt;line-height:1.45}.entry-role{margin-top:2px}.exploration-heading{margin-top:10px}.research-entry.compact{padding:6px 0}.research-entry.compact .entry-heading h4{font-size:9pt}.education-list>div{padding:6px 0}.education-list span,.education-list p{font-size:7pt}.education-list strong{font-size:8pt}}
 @media print{.profile-overline,.profile-identity h1,.profile-en,.profile-affiliation,.profile-description,.profile-facts span,.contact-list a span,.contact-list a strong{color:#202b28}.profile-facts span,.contact-list,.contact-list a{border-color:#d5ddd3}.research-section .section-intro{margin-bottom:8px}.research-thesis{padding:7px 0}.research-thesis span,.path-label{font-size:7pt}.research-thesis p{font-size:8pt;line-height:1.4;margin-top:3px}.research-path{margin-top:14px;padding-left:24px}.path-step{padding-bottom:12px;break-inside:avoid}.path-index{left:-41px;width:28px;height:28px;font-size:9pt}.path-content h3{font-size:10pt;margin-bottom:3px}.path-content>p:not(.path-label){font-size:7.5pt;line-height:1.45}.path-content .path-evidence{font-size:7pt;margin-top:5px;padding-top:4px}.path-destination .path-content{padding:8px 10px}.education-list p{line-height:1.4;margin-top:2px}}
-@media print{.project-detail{padding:9px 0;break-inside:avoid}.project-heading h3{font-size:11pt}.project-kicker,.project-subtitle{font-size:7pt}.project-detail>p:not(.project-subtitle){font-size:7.5pt;line-height:1.45;margin-top:4px}.paper-figure{display:none}.route-section .section-intro{margin-bottom:8px}}
+@media print{.project-detail{padding:9px 0;break-inside:avoid}.project-heading h3{font-size:11pt}.project-kicker,.project-subtitle{font-size:7pt}.project-detail>p:not(.project-subtitle){font-size:7.5pt;line-height:1.45;margin-top:4px}.paper-figure{display:block;break-inside:avoid;page-break-inside:avoid;margin:7px 0 0;padding:3px;border:0}.paper-figure a{border:0;overflow:visible;cursor:default}.paper-figure img{display:block;width:100%;height:auto;max-height:220mm;object-fit:contain}.route-section .section-intro{margin-bottom:8px}}
 @media print{.education-card{grid-template-columns:55px 1fr;gap:9px;padding:7px 0;break-inside:avoid}.education-stage,.education-mark,.education-topics span{font-size:7pt}.education-body h3{font-size:8pt;margin-bottom:2px}.education-body>p{font-size:7pt;line-height:1.4;margin-bottom:3px}.education-topics{margin-top:4px;gap:3px}.education-topics span{padding:1px 4px}.path-step{padding-bottom:14px}.path-content .path-question{padding:4px 6px;margin-bottom:5px}.path-content .path-role,.path-content .path-bridge,.path-destination .path-content .path-projects,.path-destination .path-content .path-role{margin-top:5px}.path-content .path-bridge{font-size:7pt;padding-top:4px}.path-destination .path-content{padding:8px 10px}}
 
 /* A continuous research narrative replaces the segmented trajectory. */
@@ -193,3 +193,41 @@ img{display:block;max-width:100%}
 .research-group .project-detail>p{margin-top:10px}
 @media(max-width:520px){#education .section-intro h2,#publications .section-intro h2,#experience .section-intro h2{font-size:22px}#education{padding-bottom:12px;margin-bottom:25px}.education-list .education-card,.education-list .education-card:last-child{padding:8px 0 9px}.research-group{padding-top:13px}.research-group+.research-group{margin-top:24px}.research-group-title{margin-bottom:8px}}
 @media print{#education .section-intro h2,#publications .section-intro h2,#experience .section-intro h2{font-size:14pt}#education{padding-bottom:6px;margin-bottom:8px}.education-list .education-card,.education-list .education-card:last-child{padding:4px 0}.research-group{padding-top:5px}.research-group+.research-group{margin-top:8px}}
+
+/* A4 layout: readable text, a compact identity header, and complete figures. */
+@media print{
+  @page{size:A4;margin:15mm}
+  body{font-size:9pt;line-height:1.5;color:#202b28}
+  .page-shell{display:block;max-width:none;width:auto;min-height:0;margin:0;box-shadow:none}
+  .profile-panel{padding:0 0 6mm;margin:0 0 6mm;border-bottom:1px solid #bfc7c1;background:#fff;color:#202b28;break-inside:avoid}
+  .profile-inner{position:static;display:grid;grid-template-columns:27mm minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:6mm;align-items:start}
+  .portrait{grid-column:1;grid-row:1 / span 3;width:27mm;height:36mm;object-fit:cover;border-radius:2px;box-shadow:none}
+  .profile-identity{grid-column:2;grid-row:1;margin:0}
+  .profile-identity h1{font-size:18pt;margin:0}
+  .profile-en{font-size:10pt;margin:0}
+  .profile-affiliation{font-size:8.5pt;margin:1mm 0 0}
+  .profile-description{grid-column:2;grid-row:2;font-size:8pt;line-height:1.4;margin:2mm 0 0}
+  .contact-list{grid-column:2;grid-row:3;display:grid;grid-template-columns:1fr 1fr;gap:1mm 5mm;margin:2mm 0 0;border:0}
+  .contact-list a{display:block;padding:0;border:0}
+  .contact-list a span{font-size:7pt}
+  .contact-list a strong{font-size:8pt;margin:0;white-space:nowrap;overflow-wrap:normal}
+  .main-content{padding:0}
+  .content-section,#education,#publications{padding-bottom:5mm;margin-bottom:6mm}
+  .section-intro,#education .section-intro,#publications .section-intro,#experience .section-intro{margin-bottom:3mm}
+  #education .section-intro h2,#publications .section-intro h2,#experience .section-intro h2{font-size:14pt}
+  .education-list .education-card,.education-list .education-card:last-child{padding:2mm 0;gap:2mm 5mm}
+  .education-main h3{font-size:9pt}
+  .research-group{padding-top:2.5mm}
+  .research-group+.research-group{margin-top:4mm}
+  .research-group-title{font-size:9pt;margin-bottom:2mm;break-after:avoid}
+  .research-group .project-heading h4{font-size:10pt;line-height:1.35;break-after:avoid}
+  .project-heading{break-after:avoid}
+  .project-detail{padding:3mm 0;break-inside:auto}
+  .main-content .project-detail>p{font-size:8.5pt;line-height:1.5;margin-top:2mm;orphans:3;widows:3}
+  .paper-figure{display:block;margin:3mm 0 0;padding:0;border:0;break-inside:avoid;page-break-inside:avoid}
+  .paper-figure a{display:block;border:0;overflow:visible;cursor:default}
+  .paper-figure img{display:block;width:auto;height:auto;max-width:100%;max-height:190mm;margin:0 auto;object-fit:contain}
+  #work-evostate .paper-figure:first-of-type img{max-width:68%}
+  #work-goformer .paper-figure img{max-width:68%}
+  #work-aep,#work-dynperturb,#work-goformer{break-inside:avoid;page-break-inside:avoid}
+}
