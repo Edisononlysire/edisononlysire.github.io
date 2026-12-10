@@ -18,5 +18,3 @@ document.querySelectorAll('[data-lang-link]').forEach(link => link.addEventListe
   event.preventDefault();
   location.href = link.getAttribute('href') + location.hash;
 }));
-
-document.getElementById('print-button')?.addEventListener('click', () => window.print());
