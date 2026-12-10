@@ -93,3 +93,63 @@ img{display:block;max-width:100%}
 .education-body h3{margin:0}
 @media(max-width:620px){.education-card,.education-card:last-child{margin:0 0 15px;padding:0}.education-card:last-child{margin-bottom:0}}
 @media print{.education-card,.education-card:last-child{margin:0 0 5px;padding:0}.education-card:last-child{margin-bottom:0}.education-body h3{margin:0}}
+
+
+/* Education: quiet editorial rows with degree and field clearly separated. */
+.education-list{border-top:1px solid var(--line)}
+.education-list .education-card,.education-list .education-card:last-child{
+  display:grid;grid-template-columns:88px minmax(0,1fr) minmax(126px,170px);
+  align-items:start;gap:18px 24px;margin:0;padding:23px 0 25px;
+  border:0;border-bottom:1px solid var(--line)
+}
+.education-list .education-degree{display:block;padding:3px 0 0;font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.education-main h3{margin:0;font-size:19px;line-height:1.45;font-weight:650;letter-spacing:-.015em}
+.education-main h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.education-list .education-college{margin:4px 0 0;font-size:14px;line-height:1.6;color:#617168}
+.education-major{display:flex;flex-direction:column;gap:5px;padding-top:3px}
+.education-major span{font-size:10px;line-height:1.4;letter-spacing:.12em;color:#89998e}
+.education-major strong{font-size:14px;line-height:1.55;font-weight:600;color:#2c4938}
+@media(max-width:1000px){
+  .education-list .education-card,.education-list .education-card:last-child{grid-template-columns:72px minmax(0,1fr);gap:6px 18px}
+  .education-major{grid-column:2;flex-direction:row;align-items:baseline;gap:10px;padding:0}
+}
+@media(max-width:520px){
+  .education-list .education-card,.education-list .education-card:last-child{grid-template-columns:1fr;gap:5px;padding:18px 0 20px}
+  .education-list .education-degree{padding:0;font-size:11px}
+  .education-main h3{font-size:17px}
+  .education-list .education-college{font-size:13px;margin-top:2px}
+  .education-major{grid-column:1;margin-top:3px}
+  .education-major strong{font-size:13px}
+}
+@media print{
+  .education-list .education-card,.education-list .education-card:last-child{grid-template-columns:42px minmax(0,1fr) 92px;gap:7px;padding:6px 0}
+  .education-list .education-degree,.education-major span{font-size:7pt}
+  .education-main h3{font-size:8pt}.education-list .education-college,.education-major strong{font-size:7pt}
+}
+
+
+/* Academic typography for the right column. */
+.main-content .section-intro h2,
+.main-content .education-degree,
+.main-content .education-main h3,
+.main-content .education-main h3 a,
+.main-content .education-college,
+.main-content .education-major strong,
+.main-content .project-kicker,
+.main-content .project-heading h3,
+.main-content .project-detail>p,
+.main-content .status,
+.main-content .status.subtle,
+.main-content .status a,
+.main-content .site-footer{color:var(--ink)}
+.main-content .education-degree{font-size:13px;letter-spacing:0;font-weight:650}
+.main-content .education-college{font-size:14px}
+.main-content .education-major{padding-top:3px}
+.main-content .education-major strong{font-size:14px;font-weight:600}
+.main-content .project-kicker{font-size:12px;letter-spacing:0;font-weight:600;margin-bottom:6px}
+.main-content .status,.main-content .status.subtle{font-size:12px;line-height:1.5;font-weight:600;background:none;border:0;border-radius:0;padding:3px 0}
+.main-content .project-detail>p{font-size:14px;line-height:1.85}
+.main-content .project-heading{gap:8px 20px}
+.main-content .project-heading h3{font-size:22px}
+@media(max-width:520px){.main-content .project-detail>p{font-size:13.5px}.main-content .education-major strong{font-size:13px}}
+@media print{.main-content .project-kicker,.main-content .status,.main-content .status.subtle{font-size:7pt}.main-content .project-detail>p{font-size:7.5pt}.main-content .project-heading h3{font-size:11pt}}
